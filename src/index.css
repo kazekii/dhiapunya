@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Identitas Warna Sahabat Sekolah (Pastel Ramah Anak + Kontras Terjaga) */
+  --color-cream: #FFFDF7;
+  --color-cream-soft: #FAF6EC;
+  --color-navy-smp: #1E3A5F;
+
+  /* Palet Pastel Utama: Hijau, Biru, Kuning, Merah Muda, Ungu */
+  --color-pastel-green: #E8F8EF;
+  --color-pastel-blue: #EBF4FF;
+  --color-pastel-yellow: #FFF8DB;
+  --color-pastel-pink: #FFEBF0;
+  --color-pastel-purple: #F3ECFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: #1E293B;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Aksesibilitas fokus keyboard yang jelas dan ramah */
+  :focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
