@@ -28,6 +28,7 @@ export default defineConfig(() => {
         },
       },
     ],
+      base: '/dhiapunya/',
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
